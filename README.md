@@ -428,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Ishakumari2830/LeetCoding/tree/master/0133-clone-graph) |
 | [0146-lru-cache](https://github.com/Ishakumari2830/LeetCoding/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Ishakumari2830/LeetCoding/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Ishakumari2830/LeetCoding/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Ishakumari2830/LeetCoding/tree/master/0219-contains-duplicate-ii) |
@@ -525,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/Ishakumari2830/LeetCoding/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ishakumari2830/LeetCoding/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Ishakumari2830/LeetCoding/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Ishakumari2830/LeetCoding/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/0344-reverse-string) |
@@ -1091,6 +1093,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Ishakumari2830/LeetCoding/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Ishakumari2830/LeetCoding/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Ishakumari2830/LeetCoding/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/Ishakumari2830/LeetCoding/tree/master/0227-basic-calculator-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Ishakumari2830/LeetCoding/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/Ishakumari2830/LeetCoding/tree/master/0258-add-digits) |
@@ -1488,6 +1491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0287-find-the-duplicate-number) |
 ## Quicksort
 |  |
