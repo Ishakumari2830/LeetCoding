@@ -1,8 +1,14 @@
 class Solution {
     public int lengthOfLastWord(String s) {
-        s = s.trim();
-         int lastSpaceIndex = s.lastIndexOf(' ');
-  
-    return s.length() - lastSpaceIndex - 1;
+        int i = s.length()-1;
+        while(i>= 0 && s.charAt(i) ==' '){
+            i--;
+        }
+        int cnt = 0;
+        while(i>=0 && s.charAt(i) != ' '){
+            cnt++;
+            i--;
+        }
+        return cnt;
     }
 }
