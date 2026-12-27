@@ -678,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Ishakumari2830/LeetCoding/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Ishakumari2830/LeetCoding/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0136-single-number) |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Ishakumari2830/LeetCoding/tree/master/0258-add-digits) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1642-water-bottles](https://github.com/Ishakumari2830/LeetCoding/tree/master/1642-water-bottles) |
@@ -762,6 +764,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Ishakumari2830/LeetCoding/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Ishakumari2830/LeetCoding/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Ishakumari2830/LeetCoding/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Ishakumari2830/LeetCoding/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Ishakumari2830/LeetCoding/tree/master/0125-valid-palindrome) |
@@ -1132,6 +1135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Ishakumari2830/LeetCoding/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Ishakumari2830/LeetCoding/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Ishakumari2830/LeetCoding/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Ishakumari2830/LeetCoding/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Ishakumari2830/LeetCoding/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
