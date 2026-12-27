@@ -726,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Ishakumari2830/LeetCoding/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0415-add-strings) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1642-water-bottles](https://github.com/Ishakumari2830/LeetCoding/tree/master/1642-water-bottles) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/1667-find-kth-bit-in-nth-binary-string) |
@@ -787,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Ishakumari2830/LeetCoding/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/Ishakumari2830/LeetCoding/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0415-add-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Ishakumari2830/LeetCoding/tree/master/0443-string-compression) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Ishakumari2830/LeetCoding/tree/master/0535-encode-and-decode-tinyurl) |
@@ -1147,6 +1149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/Ishakumari2830/LeetCoding/tree/master/0279-perfect-squares) |
 | [0342-power-of-four](https://github.com/Ishakumari2830/LeetCoding/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Ishakumari2830/LeetCoding/tree/master/0371-sum-of-two-integers) |
+| [0415-add-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0509-fibonacci-number) |
 | [0539-minimum-time-difference](https://github.com/Ishakumari2830/LeetCoding/tree/master/0539-minimum-time-difference) |
 | [0670-maximum-swap](https://github.com/Ishakumari2830/LeetCoding/tree/master/0670-maximum-swap) |
