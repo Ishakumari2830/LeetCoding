@@ -771,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Ishakumari2830/LeetCoding/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/Ishakumari2830/LeetCoding/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Ishakumari2830/LeetCoding/tree/master/0165-compare-version-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/0205-isomorphic-strings) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Ishakumari2830/LeetCoding/tree/master/0211-design-add-and-search-words-data-structure) |
@@ -1137,6 +1138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Ishakumari2830/LeetCoding/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Ishakumari2830/LeetCoding/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Ishakumari2830/LeetCoding/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Ishakumari2830/LeetCoding/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Ishakumari2830/LeetCoding/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/Ishakumari2830/LeetCoding/tree/master/0227-basic-calculator-ii) |
