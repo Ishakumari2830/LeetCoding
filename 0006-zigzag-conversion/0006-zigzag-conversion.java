@@ -1,27 +1,29 @@
 class Solution {
     public String convert(String s, int numRows) {
-        StringBuffer[] rows = new StringBuffer[numRows];
-        for(int i = 0;i<rows.length;i++){
-            rows[i]= new StringBuffer();
+        if(numRows ==1 || numRows > s.length())return s ;
+        List<StringBuilder> rows = new ArrayList<>();
+        for(int i = 0; i< numRows ; i++){
+            rows.add(new StringBuilder());
         }
-        int i = 0;
-        while(i<s.length()){
-            //vertically downward 
-            for(int idx = 0;idx<numRows && i<s.length();idx++){
-                rows[idx].append(s.charAt(i));
-                i++;
+        int row = 0;
+        int direction = 1;
+        for(int i = 0; i<s.length() ; i++){
+            rows.get(row).append(s.charAt(i));
 
+            if(row == 0){
+                direction = 1;
             }
-            //upward diagonaaly
-            for(int idx = numRows-2;idx>=1 && i<s.length();idx--){
-                rows[idx].append(s.charAt(i));
-                i++;
+            if(row == numRows -1){
+                direction = -1;
             }
+            row += direction;
         }
-        StringBuffer result = new StringBuffer();
-        for(StringBuffer curr : rows){
-            result.append(curr);
+        StringBuilder ans = new StringBuilder();
+        for(StringBuilder r : rows){
+            ans.append(r);
         }
-        return result.toString();
+        return ans.toString();
+
+
     }
 }
