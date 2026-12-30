@@ -1580,4 +1580,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ishakumari2830/LeetCoding/tree/master/1071-greatest-common-divisor-of-strings) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ishakumari2830/LeetCoding/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
